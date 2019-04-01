@@ -1,1 +1,2 @@
+Eu escolhi esse sistema por quê gosto de futebol, e acima de tudo, gosto do internacional, vivo olhando videos de futebol e entrando no site dos clubes para ver as notícias, queria criar um sistema igual, ou pelo menos parecido com os que eu estou acostumado a ver diariamente.
 O meu sistema é um site sobre o sport clube internacional que tem como principal objetivo melhorar a interação dos torcedores do clube com o próprio clube, além de expandir e divulgar a marca entre todo o publico que gosta de futebol e principalmente, gosta do clube.
