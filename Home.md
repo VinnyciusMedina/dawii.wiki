@@ -1,0 +1,1 @@
+O meu sistema é um site sobre o sport clube internacional que tem como principal objetivo melhorar a interação dos torcedores do clube com o próprio clube, além de expandir e divulgar a marca entre todo o publico que gosta de futebol e principalmente, gosta do clube.
